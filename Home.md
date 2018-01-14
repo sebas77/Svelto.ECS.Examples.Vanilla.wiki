@@ -4,7 +4,11 @@ I had a few people telling me that the project doesn't compile, although the rep
 
 However submodules are not very intuitive and since git is already a mess, I understand if someone can't sync the repository properly.
 
-That's why I ought to write some instructions. Let's start from the client I use, this works only on windows, it's called tortoisegit: https://tortoisegit.org/
+That's why I ought to write some instructions. 
+
+How to sync the repository with TortoiseGit
+
+Let's start from the client I use, this works only on windows, it's called tortoisegit: https://tortoisegit.org/
 
 First we clone the repository:
 
