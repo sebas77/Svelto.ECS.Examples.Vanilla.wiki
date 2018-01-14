@@ -7,5 +7,7 @@ However submodules are not very intuitive and since git is already a mess, I und
 That's why I ought to write some instructions. 
 
 [[How to sync the repository with TortoiseGit]]
+
 [[How to sync the repository with SourceTree]]
+
 [[How to sync the repository with the command line]]
