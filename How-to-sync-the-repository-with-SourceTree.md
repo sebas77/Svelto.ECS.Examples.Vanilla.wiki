@@ -1,6 +1,6 @@
 SourceTree is quite user friendly. Open the applicaton, log in with your account then:
 
-clone the repository, be sure that the recursive flag is unchecked!
+clone the repository, be sure that the recursive flag is **unchecked**!
 
 ![](http://www.sebaslab.com/wp-content/uploads/2018/01/stree1.png)
 
