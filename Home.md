@@ -11,3 +11,5 @@ That's why I ought to write some instructions.
 [[How to sync the repository with SourceTree]]
 
 [[How to sync the repository with the command line]]
+
+[[How to download separate zip files]]
