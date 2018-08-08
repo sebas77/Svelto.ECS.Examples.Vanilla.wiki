@@ -1,3 +1,6 @@
+
+# Just don't do it, it's way more complicated and error prone, but if you really want to do it:
+
 Right, you don't want to install git, I understand that. The process is more manual, but maybe less traumatic:
 
 * Download the repository using the Download Zip option. 
